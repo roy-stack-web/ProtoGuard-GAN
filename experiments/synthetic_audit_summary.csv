@@ -1,0 +1,6 @@
+Check,Violations,Denominator,Rate_%
+R1: Zero-Byte Flow,1,1000,0.1
+R2: Min Flow-Byte Heuristic,83,1000,8.3
+R3: Connectionless State,46,1000,4.6
+R4: Non-TCP Window Size,680,1000,68.0
+TOTAL (Any Rule Violated),701,1000,70.1

@@ -1,0 +1,23 @@
+Split,Category,Total_Rows,R1_ZeroBytes,R2_Heuristic_20B,R3_InvalidState,R4_NonTCP_Win,Total_Violations,Violation_Rate_%
+Train (82k),ALL,82332,0,0,0,0,0,0.0
+Train (82k),Analysis,677,0,0,0,0,0,0.0
+Train (82k),Backdoor,583,0,0,0,0,0,0.0
+Train (82k),DoS,4089,0,0,0,0,0,0.0
+Train (82k),Exploits,11132,0,0,0,0,0,0.0
+Train (82k),Fuzzers,6062,0,0,0,0,0,0.0
+Train (82k),Generic,18871,0,0,0,0,0,0.0
+Train (82k),Normal,37000,0,0,0,0,0,0.0
+Train (82k),Reconnaissance,3496,0,0,0,0,0,0.0
+Train (82k),Shellcode,378,0,0,0,0,0,0.0
+Train (82k),Worms,44,0,0,0,0,0,0.0
+Test (175k),ALL,175341,0,0,0,0,0,0.0
+Test (175k),Analysis,2000,0,0,0,0,0,0.0
+Test (175k),Backdoor,1746,0,0,0,0,0,0.0
+Test (175k),DoS,12264,0,0,0,0,0,0.0
+Test (175k),Exploits,33393,0,0,0,0,0,0.0
+Test (175k),Fuzzers,18184,0,0,0,0,0,0.0
+Test (175k),Generic,40000,0,0,0,0,0,0.0
+Test (175k),Normal,56000,0,0,0,0,0,0.0
+Test (175k),Reconnaissance,10491,0,0,0,0,0,0.0
+Test (175k),Shellcode,1133,0,0,0,0,0,0.0
+Test (175k),Worms,130,0,0,0,0,0,0.0
